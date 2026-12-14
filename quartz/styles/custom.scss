@@ -1,0 +1,31 @@
+@use "./variables.scss" as *;
+
+/* Quartz graph: low saturation, light nodes */
+
+.graph-view.color-fill {
+  color: #c3cedb;
+}
+
+.graph-view.color-fill-focused {
+  color: #b9aede;
+}
+
+.graph-view.color-fill-tag {
+  color: #b7d3cd;
+}
+
+.graph-view.color-line {
+  color: #e7ecf2;
+}
+
+.graph-view.color-line-highlight {
+  color: #b9aede;
+}
+
+.graph-view.color-text {
+  color: #6b7685;
+}
+
+.graph-container canvas {
+  filter: saturate(0.55) brightness(1.08);
+}
